@@ -6,6 +6,7 @@ from decimal import Decimal
 
 import psycopg
 from dotenv import load_dotenv
+from tricky_cases import add_tricky_cases
 
 SEED = 42
 TODAY = date(2026, 12, 25)  # fixed, so results never drift
@@ -55,13 +56,13 @@ def seed(conn):
             (order_id, f"TEST-TRK-{n:04d}", address, "delivered",
              paid_at + timedelta(days=rng.randint(2, 7))),
         )
-
-
+     
+    add_tricky_cases(conn, TODAY)
 if __name__ == "__main__":
     load_dotenv()
     with psycopg.connect(os.environ["DATABASE_URL"]) as conn:
         seed(conn)
-        for table in ("customers", "orders", "payments", "shipments"):
+        for table in ("customers", "orders", "payments", "shipments", "disputes"):
             count = conn.execute(f"SELECT count(*) FROM {table}").fetchone()[0]
             print(table, count)
         total = conn.execute("SELECT sum(amount) FROM orders").fetchone()[0]
