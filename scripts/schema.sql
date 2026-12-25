@@ -78,3 +78,10 @@ CREATE TABLE IF NOT EXISTS audit_log (
     details TEXT,
     created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
+
+
+CREATE TABLE IF NOT EXISTS ai_usage (
+    case_id INTEGER NOT NULL,
+    visitor_id TEXT NOT NULL,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);

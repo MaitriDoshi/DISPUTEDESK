@@ -1,6 +1,7 @@
 import os
 
 import psycopg
+from app import config
 
 from app.rules import Case
 
@@ -77,3 +78,29 @@ def review(case_id, visitor, action, final_reply):
         if row:
             log(conn, case_id, visitor, action)
     return row is not None
+
+def use_ai_call(case_id, visitor):
+    with connect() as conn:
+        conn.execute("SELECT pg_advisory_xact_lock(1)")  # one at a time
+        mine, total = conn.execute(
+            "SELECT count(*) FILTER (WHERE visitor_id = %s), count(*) "
+            "FROM ai_usage WHERE created_at > now() - interval '1 day'",
+            (visitor,)).fetchone()
+        if (mine >= config.MAX_RUNS_PER_VISITOR
+                or total >= config.MAX_RUNS_PER_DAY):
+            return False
+        conn.execute("INSERT INTO ai_usage (case_id, visitor_id) "
+                     "VALUES (%s, %s)", (case_id, visitor))
+    return True
+
+
+def reset_visitor(visitor):
+    with connect() as conn:
+        rows = conn.execute(
+            "SELECT case_id FROM ai_usage WHERE visitor_id = %s UNION "
+            "SELECT dispute_id FROM decisions WHERE visitor_id = %s",
+            (visitor, visitor)).fetchall()
+        for table in ("audit_log", "decisions", "disputes"):
+            conn.execute(f"DELETE FROM {table} WHERE visitor_id = %s",
+                         (visitor,))
+    return [row[0] for row in rows]

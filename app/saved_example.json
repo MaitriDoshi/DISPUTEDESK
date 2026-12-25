@@ -1,0 +1,25 @@
+{
+  "label": "Saved example: recorded earlier, no live AI",
+  "category": "not_received",
+  "recommendation": "FIGHT",
+  "reason": "Tracking shows delivery to the order address.",
+  "policy": [
+    {
+      "document": "Item Not Received Policy",
+      "section": "Proof of delivery",
+      "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+    },
+    {
+      "document": "Item Not Received Policy",
+      "section": "Missing or conflicting proof",
+      "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+    },
+    {
+      "document": "Item Not Received Policy",
+      "section": "Lost parcels",
+      "text": "If the carrier marks the parcel as lost, accept the dispute. "
+    }
+  ],
+  "draft": "Dear Customer,\n\nWe are writing regarding the dispute for order ID 31 placed on 2026-11-25 for the amount of 45.00. \n\nAccording to our records, tracking number TEST-TRK-A1 shows that the parcel was delivered on 2026-11-28 to the shipping address provided: 1 Sample Street, Testville. \n\nAs the shipment status confirms delivery to the correct address, we are contesting this claim. \n\nSincerely,\nCustomer Support",
+  "warnings": []
+}

@@ -1,20 +1,20 @@
+import json
+import logging
 import os
 import secrets
 from dataclasses import asdict
+from decimal import Decimal
+from pathlib import Path as FilePath
 from typing import Literal
 
-import logging
-
-from langgraph.types import Command
-
-from app.workflow import open_graph
-
 from dotenv import load_dotenv
-from fastapi import Depends, FastAPI, Header, HTTPException, Path
+from fastapi import Depends, FastAPI, Header, HTTPException, Path, Query
+from langgraph.types import Command
 from pydantic import BaseModel, Field
 
 from app import config, db
 from app.rules import decide, priority
+from app.workflow import open_graph
 
 load_dotenv()
 app = FastAPI(title="DisputeDesk (made-up data)")
@@ -52,12 +52,16 @@ def find(case_id, visitor):
     return found[0]
 
 
-def summary(case):
+def summary(case, cost=config.STAFF_COST_PER_HOUR):
     choice, reason = decide(case, config.TODAY)
     return {"id": case.id, "type": case.dispute_type, "amount": case.amount,
             "deadline": case.deadline, "recommendation": choice,
             "reason": reason,
-            "priority": priority(case, choice, config.TODAY)}
+            "priority": priority(case, choice, config.TODAY, cost)}
+
+
+def thread(visitor, case_id):
+    return {"configurable": {"thread_id": f"{visitor}:{case_id}"}}
 
 
 @app.get("/health")
@@ -66,8 +70,10 @@ def health():
 
 
 @app.get("/cases", dependencies=protected)
-def list_cases(visitor: str = Depends(visitor_id)):
-    rows = [summary(case) for case, _ in db.get_cases(visitor)]
+def list_cases(visitor: str = Depends(visitor_id),
+               cost_per_hour: Decimal = Query(
+                   config.STAFF_COST_PER_HOUR, ge=0, le=1000)):
+    rows = [summary(case, cost_per_hour) for case, _ in db.get_cases(visitor)]
     return sorted(rows, key=lambda r: r["priority"], reverse=True)
 
 
@@ -94,24 +100,32 @@ def create_case(body: NewCase, visitor: str = Depends(visitor_id)):
     return {"id": new_id}
 
 
-def thread(visitor, case_id):
-    return {"configurable": {"thread_id": f"{visitor}:{case_id}"}}
-
-
 @app.post("/cases/{case_id}/run", dependencies=protected)
 def run_case(case_id: int = CaseId, visitor: str = Depends(visitor_id)):
     find(case_id, visitor)
     try:
         with open_graph() as graph:
-            state = graph.invoke({"case_id": case_id, "visitor": visitor},
-                                 thread(visitor, case_id))
+            run = thread(visitor, case_id)
+            saved = graph.get_state(run)
+            cached = ("warnings" in saved.values
+                      and saved.next in ((), ("approve",)))
+            if cached:
+                state = saved.values
+            elif db.use_ai_call(case_id, visitor):
+                state = graph.invoke(
+                    {"case_id": case_id, "visitor": visitor}, run)
+            else:
+                raise HTTPException(429, "AI limit reached. "
+                                         "Try the saved example.")
+    except HTTPException:
+        raise
     except Exception:
         logging.exception("Workflow failed")
         raise HTTPException(503, "The AI step failed or hit its limit. "
                                  "Your case is safe, so try again later.")
     keys = ("category", "recommendation", "reason", "policy", "draft",
             "warnings")
-    return {key: state.get(key) for key in keys}
+    return {**{key: state.get(key) for key in keys}, "cached": cached}
 
 
 @app.post("/cases/{case_id}/decision", dependencies=protected)
@@ -121,8 +135,22 @@ def record_decision(body: Review, case_id: int = CaseId,
     if body.action == "edit" and not (body.final_reply or "").strip():
         raise HTTPException(422, "An edit needs the edited reply")
     with open_graph() as graph:
-        config_ = thread(visitor, case_id)
-        if "approve" not in graph.get_state(config_).next:
+        run = thread(visitor, case_id)
+        if "approve" not in graph.get_state(run).next:
             raise HTTPException(409, "Run the case first, or it is reviewed")
-        graph.invoke(Command(resume=body.model_dump()), config_)
+        graph.invoke(Command(resume=body.model_dump()), run)
     return {"saved": True}
+
+
+@app.post("/reset", dependencies=protected)
+def reset(visitor: str = Depends(visitor_id)):
+    with open_graph() as graph:
+        for case_id in db.reset_visitor(visitor):
+            graph.checkpointer.delete_thread(f"{visitor}:{case_id}")
+    return {"reset": True}
+
+
+@app.get("/example", dependencies=protected)
+def example():
+    path = FilePath("app/saved_example.json")
+    return json.loads(path.read_text(encoding="utf-8"))
