@@ -12,6 +12,8 @@ from fastapi import Depends, FastAPI, Header, HTTPException, Path, Query
 from langgraph.types import Command
 from pydantic import BaseModel, Field
 
+from app import dashboard as stats
+
 from app import config, db
 from app.rules import decide, priority
 from app.workflow import open_graph
@@ -154,3 +156,16 @@ def reset(visitor: str = Depends(visitor_id)):
 def example():
     path = FilePath("app/saved_example.json")
     return json.loads(path.read_text(encoding="utf-8"))
+
+@app.get("/dashboard", dependencies=protected)
+def dashboard(staff_minutes: int = Query(15, ge=1, le=480)):
+    rows = []
+    for case, _ in db.get_cases(""):  # shared samples only
+        row = summary(case)
+        row["days_left"] = (case.deadline - config.TODAY).days
+        row["minutes"] = config.HANDLING_MINUTES[row["recommendation"]]
+        rows.append(row)
+    saved = (config.HANDLING_MINUTES["FIGHT"]
+             - config.HANDLING_MINUTES["ACCEPT"])
+    return {**stats.report(rows, staff_minutes, saved),
+            "prep_times": stats.prep_times()}
