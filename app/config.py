@@ -8,3 +8,4 @@ EVIDENCE_WEIGHT = {"FIGHT": Decimal("1.0"), "NEEDS_PROOF": Decimal("0.5"),
                    "ACCEPT": Decimal("0.0")}
 
 TODAY = date(2026, 12, 25)
+GEMINI_MODEL = "gemini-3.5-flash-lite"

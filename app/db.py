@@ -50,14 +50,21 @@ def log(conn, case_id, visitor, event):
         "VALUES (%s, %s, %s)", (case_id, visitor, event))
 
 
-def save_decision(case_id, visitor, recommendation, reason):
+def save_decision(case_id, visitor, recommendation, reason, draft=None):
     with connect() as conn:
         conn.execute(
             "INSERT INTO decisions (dispute_id, visitor_id, recommendation, "
-            "reason) VALUES (%s, %s, %s, %s)",
-            (case_id, visitor, recommendation, reason))
+            "reason, draft) VALUES (%s, %s, %s, %s, %s)",
+            (case_id, visitor, recommendation, reason, draft))
         log(conn, case_id, visitor, "recommended")
 
+
+def get_order(case_id):
+    with connect() as conn:
+        return conn.execute(
+            "SELECT o.id, o.order_date, o.item FROM orders o "
+            "JOIN disputes d ON d.order_id = o.id WHERE d.id = %s",
+            (case_id,)).fetchone()
 
 def review(case_id, visitor, action, final_reply):
     with connect() as conn:

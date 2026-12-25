@@ -3,6 +3,12 @@ import secrets
 from dataclasses import asdict
 from typing import Literal
 
+import logging
+
+from langgraph.types import Command
+
+from app.workflow import open_graph
+
 from dotenv import load_dotenv
 from fastapi import Depends, FastAPI, Header, HTTPException, Path
 from pydantic import BaseModel, Field
@@ -88,13 +94,24 @@ def create_case(body: NewCase, visitor: str = Depends(visitor_id)):
     return {"id": new_id}
 
 
+def thread(visitor, case_id):
+    return {"configurable": {"thread_id": f"{visitor}:{case_id}"}}
+
+
 @app.post("/cases/{case_id}/run", dependencies=protected)
 def run_case(case_id: int = CaseId, visitor: str = Depends(visitor_id)):
-    case, _ = find(case_id, visitor)
-    result = summary(case)
-    db.save_decision(case_id, visitor, result["recommendation"],
-                     result["reason"])
-    return result
+    find(case_id, visitor)
+    try:
+        with open_graph() as graph:
+            state = graph.invoke({"case_id": case_id, "visitor": visitor},
+                                 thread(visitor, case_id))
+    except Exception:
+        logging.exception("Workflow failed")
+        raise HTTPException(503, "The AI step failed or hit its limit. "
+                                 "Your case is safe, so try again later.")
+    keys = ("category", "recommendation", "reason", "policy", "draft",
+            "warnings")
+    return {key: state.get(key) for key in keys}
 
 
 @app.post("/cases/{case_id}/decision", dependencies=protected)
@@ -103,6 +120,9 @@ def record_decision(body: Review, case_id: int = CaseId,
     find(case_id, visitor)
     if body.action == "edit" and not (body.final_reply or "").strip():
         raise HTTPException(422, "An edit needs the edited reply")
-    if not db.review(case_id, visitor, body.action, body.final_reply):
-        raise HTTPException(409, "Run the case first, or it is already reviewed")
+    with open_graph() as graph:
+        config_ = thread(visitor, case_id)
+        if "approve" not in graph.get_state(config_).next:
+            raise HTTPException(409, "Run the case first, or it is reviewed")
+        graph.invoke(Command(resume=body.model_dump()), config_)
     return {"saved": True}
