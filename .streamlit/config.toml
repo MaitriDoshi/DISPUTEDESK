@@ -1,0 +1,15 @@
+[theme]
+base = "light"
+primaryColor = "#2457D6"
+textColor = "#172033"
+borderColor = "#E3E7EE"
+showWidgetBorder = true
+baseRadius = "6px"
+baseFontSize = 14
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+dataframeHeaderBackgroundColor = "#F6F8FB"
+[theme.sidebar]
+backgroundColor = "#0F1B2D"
+secondaryBackgroundColor = "#1B2A42"
+textColor = "#E6EBF4"
+borderColor = "#2A3A55"

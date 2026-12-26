@@ -13,6 +13,7 @@ from langgraph.types import Command
 from pydantic import BaseModel, Field
 
 from app import dashboard as stats
+from app import insights
 
 from app import config, db
 from app.rules import decide, priority
@@ -169,3 +170,27 @@ def dashboard(staff_minutes: int = Query(15, ge=1, le=480)):
              - config.HANDLING_MINUTES["ACCEPT"])
     return {**stats.report(rows, staff_minutes, saved),
             "prep_times": stats.prep_times()}
+
+
+@app.get("/queue", dependencies=protected)
+def queue(visitor: str = Depends(visitor_id),
+          cost_per_hour: Decimal = Query(
+              config.STAFF_COST_PER_HOUR, ge=0, le=1000)):
+    extra = insights.details(visitor)
+    rows = [{**summary(case, cost_per_hour), **extra.get(case.id, {}),
+             "days_left": (case.deadline - config.TODAY).days,
+             "missing": insights.missing(case)}
+            for case, _ in db.get_cases(visitor)]
+    return sorted(rows, key=lambda r: r["priority"], reverse=True)
+
+
+@app.get("/cases/{case_id}/workflow", dependencies=protected)
+def workflow_state(case_id: int = CaseId,
+                   visitor: str = Depends(visitor_id)):
+    find(case_id, visitor)
+    with open_graph() as graph:
+        saved = graph.get_state(thread(visitor, case_id))
+    keys = ("category", "policy", "draft", "warnings")
+    return {**{key: saved.values.get(key) for key in keys},
+            "started": bool(saved.values), "next": list(saved.next),
+            "failed": any(task.error for task in saved.tasks)}
