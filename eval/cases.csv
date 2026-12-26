@@ -1,0 +1,31 @@
+id,type,days_left,tracking,status,address,amount,order_amount,payments,expected,expected_section
+1,item_not_received,5,yes,delivered,match,45,45,45,FIGHT,Proof of delivery
+2,item_not_received,0,yes,delivered,match,45,45,45,FIGHT,Proof of delivery
+3,item_not_received,-1,yes,delivered,match,45,45,45,ACCEPT,Expired deadline
+4,item_not_received,5,no,delivered,match,45,45,45,NEEDS_PROOF,Missing or conflicting proof
+5,item_not_received,5,no,shipped,match,45,45,45,NEEDS_PROOF,Missing or conflicting proof
+6,item_not_received,5,yes,shipped,match,45,45,45,NEEDS_PROOF,Missing or conflicting proof
+7,item_not_received,5,yes,delivered,differs,45,45,45,NEEDS_PROOF,Missing or conflicting proof
+8,item_not_received,5,yes,lost,match,45,45,45,ACCEPT,Lost parcels
+9,item_not_received,1,yes,lost,differs,45,45,45,ACCEPT,Lost parcels
+10,item_not_received,-3,no,shipped,match,45,45,45,ACCEPT,Expired deadline
+11,item_not_received,9,yes,delivered,match,200,200,200,FIGHT,Proof of delivery
+12,item_not_received,2,no,delivered,differs,45,45,45,NEEDS_PROOF,Missing or conflicting proof
+13,item_not_received,0,no,delivered,match,45,45,45,NEEDS_PROOF,Missing or conflicting proof
+14,item_not_received,5,yes,delivered,match,45,40,40,NEEDS_PROOF,Missing or conflicting proof
+15,item_not_received,-1,yes,lost,match,45,45,45,ACCEPT,Expired deadline
+16,charged_twice,5,yes,delivered,match,45,45,45,FIGHT,Single charge
+17,charged_twice,5,yes,delivered,match,45,45,45|45,ACCEPT,Repeated charge
+18,charged_twice,5,yes,delivered,match,45,45,45|45|45,ACCEPT,Repeated charge
+19,charged_twice,5,yes,delivered,match,45,45,none,NEEDS_PROOF,Unclear payments
+20,charged_twice,5,yes,delivered,match,45,45,45|10,NEEDS_PROOF,Unclear payments
+21,charged_twice,0,yes,delivered,match,45,45,45,FIGHT,Single charge
+22,charged_twice,0,yes,delivered,match,45,45,45|45,ACCEPT,Repeated charge
+23,charged_twice,-1,yes,delivered,match,45,45,45,ACCEPT,Expired deadline
+24,charged_twice,-2,yes,delivered,match,45,45,45|45,ACCEPT,Expired deadline
+25,charged_twice,5,yes,delivered,match,45,30,30,NEEDS_PROOF,Unclear payments
+26,charged_twice,1,yes,delivered,match,200,200,200,FIGHT,Single charge
+27,charged_twice,2,yes,delivered,match,12.50,12.50,12.50|12.50,ACCEPT,Repeated charge
+28,item_not_received,1,yes,delivered,match,12.50,12.50,12.50,FIGHT,Proof of delivery
+29,item_not_received,7,yes,shipped,differs,45,45,45,NEEDS_PROOF,Missing or conflicting proof
+30,charged_twice,3,yes,delivered,match,99,99,none,NEEDS_PROOF,Unclear payments
