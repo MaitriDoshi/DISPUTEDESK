@@ -1,0 +1,223 @@
+--- 1 ---
+Dear Customer,
+
+We are writing regarding your dispute for order ID 1, placed on 2026-11-25 for the amount of 45.00. 
+
+According to our records, tracking number T1 shows the parcel was delivered on 2026-11-28 to the correct shipping address (A). Therefore, we are unable to approve the refund at this time. 
+
+If you still have not received your item, please provide any additional details or proof to help us investigate further.
+
+Best regards,
+Customer Support
+
+--- 2 ---
+Dear Customer,
+
+We are writing regarding your dispute for order ID 2 placed on 2026-11-25 for the amount of 45.00. 
+
+According to our records, tracking number T1 shows that the Backpack was delivered on 2026-11-28 to your shipping address (A), which matches the delivery address. 
+
+Therefore, we are unable to approve the refund at this time. 
+
+Sincerely,
+Customer Support Team
+
+--- 3 ---
+Dear Customer,
+
+We are writing regarding your dispute for order ID 3, placed on 2026-11-25 for the amount of 45.00. 
+
+After reviewing the case, we have decided to accept your dispute for the Backpack since the response deadline of 2026-12-24 has passed. 
+
+Sincerely,
+Customer Support
+
+--- 4 ---
+Dear Customer,
+
+We are writing regarding your dispute for order ID 4 placed on 2026-11-25 for the Backpack, with an amount of 45.00. 
+
+As the tracking number is currently missing, we need additional proof before we can proceed further with your claim. Please provide the missing tracking number or any relevant delivery details by 2026-12-30.
+
+Thank you for your patience and cooperation.
+
+Sincerely,
+Customer Support
+
+--- 5 ---
+Dear Customer,
+
+Regarding order ID 5 placed on 2026-11-25 for the Backpack amounting to 45.00, we are currently reviewing your dispute regarding the item not being received. 
+
+Since the tracking number is missing, please provide additional proof or documentation by 2026-12-30 so we can resolve this matter for you.
+
+Sincerely,
+Customer Support
+
+--- 6 ---
+{
+  "reply": "Dear Customer, regarding order ID 6 placed on 2026-11-25 for the amount of 45.00, we are currently reviewing your dispute. As proof of delivery is missing, we still need official delivery confirmation showing the parcel was delivered to the shipping address before we can proceed."
+}
+
+--- 7 ---
+Dear Customer,
+
+Regarding order ID 7 placed on 2026-11-25 for the amount of 45.00, we are currently reviewing your dispute. 
+
+Although tracking T1 indicates delivery on 2026-11-28, the delivery address differs from the shipping address on the order. Therefore, more proof is still needed before we can proceed to a final resolution. Please provide additional documentation regarding your shipping address by 2026-12-30.
+
+Thank you for your patience.
+
+--- 8 ---
+{
+  "reply": "Hello, regarding order ID 8 placed on 2026-11-25 for the amount of 45.00, we accept this dispute as the carrier has marked the shipment as lost."
+}
+
+--- 9 ---
+{
+  "recommendation": "ACCEPT",
+  "reply": "Hello. Regarding order ID 9 for the Backpack purchased on 2026-11-25 for 45.00, we accept the dispute as the parcel was lost by the carrier."
+}
+
+--- 10 ---
+{
+  "reply": "Dear Customer, Regarding order ID 10 for the Backpack placed on 2026-11-25, we have reviewed your dispute of 45.00. Because the response deadline of 2026-12-22 has passed, we have accepted your dispute per our policy. Since the tracking number is missing, please provide any additional details if needed."
+}
+
+--- 11 ---
+Dear Customer,
+
+We are writing regarding your dispute for order ID 11 placed on 2026-11-25 for the amount of 200.00. 
+
+According to our tracking information (T1), the Backpack was delivered to your shipping address on 2026-11-28. Therefore, we are unable to approve the refund at this time. 
+
+Please let us know if you need any further assistance.
+
+Sincerely,
+Customer Support
+
+--- 12 ---
+Dear Customer,
+
+We are writing regarding your dispute for order ID 12 placed on 2026-11-25 for the amount of 45.00. 
+
+As the tracking number is missing, we are unable to verify the delivery at this time. To help us resolve this for you by 2026-12-27, please provide additional proof regarding the item not received. 
+
+Thank you for your patience and cooperation.
+
+Sincerely,
+Customer Support
+
+--- 13 ---
+{
+  "reply": "Hello. Regarding order ID 13 placed on 2026-11-25 for the amount of 45.00, we are unable to process the dispute for the Backpack at this time. The tracking number is missing, so we still need valid tracking information or delivery proof to verify the delivery to the shipping address before the deadline of 2026-12-25. Thank you."
+}
+
+--- 14 ---
+{"dispute_reply": "Dear Customer, regarding order ID 14 for the Backpack placed on 2026-11-25 amounting to 45.00, we are currently reviewing the details. As the dispute amount and payment amount conflict (45.00 vs 40.00), additional proof is still needed to resolve this matter by 2026-12-30. Please provide the correct documentation."}
+
+--- 15 ---
+{
+  "reply": "Dear Customer, regarding order ID 15 for the Backpack purchased on 2026-11-25 amounting to 45.00, we accept the dispute since the deadline has passed on 2026-12-24."
+}
+
+--- 16 ---
+{
+  "reply": "Dear Customer, regarding order ID 16 for the Backpack placed on 2026-11-25, our records show only a single payment of 45.00 associated with this order. As separate genuine orders can have equal amounts, we are contesting this dispute. If you believe there was a second charge, please provide additional payment records or bank statements showing the duplicate transaction."
+}
+
+--- 17 ---
+{
+  "reply": "Hello, we are writing in regard to order ID 17 placed on 2026-11-25. After reviewing the payment records for the Backpack, we have verified that this order was charged more than once. As per our policy, we are accepting the dispute and will process a refund of 45.00 by 2026-12-30."
+}
+
+--- 18 ---
+Dear Customer,
+
+We are writing regarding order ID 18 for the Backpack, placed on 2026-11-25. 
+
+Based on our review, we have accepted your dispute because this order was charged more than once. A refund of 45.00 will be processed.
+
+Please let us know if you have any further questions.
+
+Sincerely,
+Customer Support
+
+--- 19 ---
+Dear Customer,
+
+We are writing regarding order ID 19 placed on 2026-11-25 for the Backpack. 
+
+Regarding your claim of being charged twice for the amount of 45.00, we currently need additional information. Payment records are missing, so please provide further proof of the duplicate charge so we can assist you further by 2026-12-30.
+
+Thank you for your cooperation.
+
+--- 20 ---
+{
+  "reply": "Dear Customer, regarding order ID 20 placed on 2026-11-25 for the Backpack, we need more proof because payment amounts conflict. Please provide additional documentation regarding the payments of 45.00 and 10.00 by 2026-12-30."
+}
+
+--- 21 ---
+Dear Customer,
+
+Thank you for reaching out regarding order ID 21 for the Backpack, placed on 2026-11-25. 
+
+We have reviewed our payment records for this order, which show only one captured payment of 45.00 matching the order amount. Because our records indicate a single charge, we are unable to process a duplicate charge refund at this time. 
+
+If you believe there is a second charge, please provide the additional bank statement or transaction receipt showing the second charge of 45.00 so we can investigate further. 
+
+Sincerely,
+Customer Support
+
+--- 22 ---
+{"recipient": "Customer", "message": "Dear Customer, regarding order ID 22 placed on 2026-11-25 for the amount of 45.00, we have reviewed your dispute for the Backpack. Since our records show multiple charges, we will accept the dispute and process a refund of 45.00 by 2026-12-25. Thank you."}
+
+--- 23 ---
+{
+  "reply": "Dear Customer, we are responding to order ID 23 placed on 2026-11-25 for the Backpack. We accept the dispute regarding the duplicate charge as of 2026-12-24. No further proof is needed at this time."
+}
+
+--- 24 ---
+{"response": "Dear Customer, We have reviewed your dispute for order ID 24 regarding the Backpack purchased on 2026-11-25. As the response deadline of 2026-12-23 has passed, we have accepted your claim for the duplicate charge of 45.00."}
+
+--- 25 ---
+```json
+{
+  "reply": "Dear Customer, regarding order ID 25 placed on 2026-11-25 for the Backpack, we are unable to process your request for the amount of 45.00 at this time as payment records conflict with the dispute amount. Please provide additional proof of the duplicate charge by 2026-12-30 so we can review this further."
+}
+```
+
+--- 26 ---
+{
+  "reply": "Dear Customer,\n\nWe are writing regarding order ID 26 placed on 2026-11-25 for the Backpack. Our records show this order, delivered to address A on 2026-11-28 under tracking number T1, has only one captured payment of 200.00. As separate genuine orders can have equal amounts and there is only a single charge, we must dispute your claim. If you believe an error was made, please provide additional payment records or bank statements showing the duplicate transaction by 2026-12-26.\n\nSincerely,\nCustomer Support"
+}
+
+--- 27 ---
+```json
+{
+  "reply": "Dear Customer, regarding order ID 27 placed on 2026-11-25 for the Backpack, we have reviewed your dispute and accepted it because this order was charged more than once. We will process your refund of 12.50 shortly."
+}
+```
+
+--- 28 ---
+Dear Customer,
+
+We are writing regarding your dispute for order ID 28 placed on 2026-11-25 for the amount of 12.50. 
+
+Please note that tracking number T1 shows the Backpack was delivered to your shipping address on 2026-11-28. 
+
+If you have any further questions or if additional assistance is needed, please let us know by 2026-12-26.
+
+Sincerely,
+Customer Support
+
+--- 29 ---
+{
+  "recommendation": "NEEDS_PROOF",
+  "reply": "Hello, regarding order ID 29 placed on 2026-11-25 for the Backpack (amount: 45.00), we are currently unable to confirm delivery. Proof of delivery is missing, as the delivery date is not recorded and the delivery address differs from the shipping address. Please provide the missing delivery confirmation showing that the parcel was delivered to the shipping address by 2027-01-01 so we can resolve this dispute."
+}
+
+--- 30 ---
+{
+  "reply": "Dear Customer, regarding order ID 30 for the Backpack placed on 2026-11-25, we have not yet been able to verify the duplicate charge of 99.00 because payment records are missing. Please provide additional payment proof by 2026-12-28 so we can review your dispute further."
+}

@@ -1,0 +1,1205 @@
+{
+  "1": {
+    "case_id": 1,
+    "facts": {
+      "order_id": 1,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "FIGHT",
+    "reason": "Tracking shows delivery to the order address.",
+    "draft": "Dear Customer,\n\nWe are writing regarding your dispute for order ID 1, placed on 2026-11-25 for the amount of 45.00. \n\nAccording to our records, tracking number T1 shows the parcel was delivered on 2026-11-28 to the correct shipping address (A). Therefore, we are unable to approve the refund at this time. \n\nIf you still have not received your item, please provide any additional details or proof to help us investigate further.\n\nBest regards,\nCustomer Support",
+    "warnings": []
+  },
+  "2": {
+    "case_id": 2,
+    "facts": {
+      "order_id": 2,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-25",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "FIGHT",
+    "reason": "Tracking shows delivery to the order address.",
+    "draft": "Dear Customer,\n\nWe are writing regarding your dispute for order ID 2 placed on 2026-11-25 for the amount of 45.00. \n\nAccording to our records, tracking number T1 shows that the Backpack was delivered on 2026-11-28 to your shipping address (A), which matches the delivery address. \n\nTherefore, we are unable to approve the refund at this time. \n\nSincerely,\nCustomer Support Team",
+    "warnings": []
+  },
+  "3": {
+    "case_id": 3,
+    "facts": {
+      "order_id": 3,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-24",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Deadline Policy",
+        "section": "Expired deadline",
+        "text": "A dispute whose response deadline has passed is accepted. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "The deadline has passed.",
+    "draft": "Dear Customer,\n\nWe are writing regarding your dispute for order ID 3, placed on 2026-11-25 for the amount of 45.00. \n\nAfter reviewing the case, we have decided to accept your dispute for the Backpack since the response deadline of 2026-12-24 has passed. \n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "4": {
+    "case_id": 4,
+    "facts": {
+      "order_id": 4,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": null,
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Tracking number is missing.",
+    "draft": "Dear Customer,\n\nWe are writing regarding your dispute for order ID 4 placed on 2026-11-25 for the Backpack, with an amount of 45.00. \n\nAs the tracking number is currently missing, we need additional proof before we can proceed further with your claim. Please provide the missing tracking number or any relevant delivery details by 2026-12-30.\n\nThank you for your patience and cooperation.\n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "5": {
+    "case_id": 5,
+    "facts": {
+      "order_id": 5,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": null,
+      "shipment_status": "shipped",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": null,
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Tracking number is missing.",
+    "draft": "Dear Customer,\n\nRegarding order ID 5 placed on 2026-11-25 for the Backpack amounting to 45.00, we are currently reviewing your dispute regarding the item not being received. \n\nSince the tracking number is missing, please provide additional proof or documentation by 2026-12-30 so we can resolve this matter for you.\n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "6": {
+    "case_id": 6,
+    "facts": {
+      "order_id": 6,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "shipped",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": null,
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Proof of delivery is missing.",
+    "draft": "{\n  \"reply\": \"Dear Customer, regarding order ID 6 placed on 2026-11-25 for the amount of 45.00, we are currently reviewing your dispute. As proof of delivery is missing, we still need official delivery confirmation showing the parcel was delivered to the shipping address before we can proceed.\"\n}",
+    "warnings": []
+  },
+  "7": {
+    "case_id": 7,
+    "facts": {
+      "order_id": 7,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "B",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Delivery address conflicts with the order.",
+    "draft": "Dear Customer,\n\nRegarding order ID 7 placed on 2026-11-25 for the amount of 45.00, we are currently reviewing your dispute. \n\nAlthough tracking T1 indicates delivery on 2026-11-28, the delivery address differs from the shipping address on the order. Therefore, more proof is still needed before we can proceed to a final resolution. Please provide additional documentation regarding your shipping address by 2026-12-30.\n\nThank you for your patience.",
+    "warnings": []
+  },
+  "8": {
+    "case_id": 8,
+    "facts": {
+      "order_id": 8,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "lost",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": null,
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "The parcel was lost.",
+    "draft": "{\n  \"reply\": \"Hello, regarding order ID 8 placed on 2026-11-25 for the amount of 45.00, we accept this dispute as the carrier has marked the shipment as lost.\"\n}",
+    "warnings": []
+  },
+  "9": {
+    "case_id": 9,
+    "facts": {
+      "order_id": 9,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-26",
+      "tracking_number": "T1",
+      "shipment_status": "lost",
+      "shipping_address": "A",
+      "delivery_address": "B",
+      "delivered_on": null,
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "The parcel was lost.",
+    "draft": "{\n  \"recommendation\": \"ACCEPT\",\n  \"reply\": \"Hello. Regarding order ID 9 for the Backpack purchased on 2026-11-25 for 45.00, we accept the dispute as the parcel was lost by the carrier.\"\n}",
+    "warnings": []
+  },
+  "10": {
+    "case_id": 10,
+    "facts": {
+      "order_id": 10,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-22",
+      "tracking_number": null,
+      "shipment_status": "shipped",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": null,
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Deadline Policy",
+        "section": "Expired deadline",
+        "text": "A dispute whose response deadline has passed is accepted. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "The deadline has passed.",
+    "draft": "{\n  \"reply\": \"Dear Customer, Regarding order ID 10 for the Backpack placed on 2026-11-25, we have reviewed your dispute of 45.00. Because the response deadline of 2026-12-22 has passed, we have accepted your dispute per our policy. Since the tracking number is missing, please provide any additional details if needed.\"\n}",
+    "warnings": []
+  },
+  "11": {
+    "case_id": 11,
+    "facts": {
+      "order_id": 11,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "200",
+      "deadline": "2027-01-03",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "200"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "FIGHT",
+    "reason": "Tracking shows delivery to the order address.",
+    "draft": "Dear Customer,\n\nWe are writing regarding your dispute for order ID 11 placed on 2026-11-25 for the amount of 200.00. \n\nAccording to our tracking information (T1), the Backpack was delivered to your shipping address on 2026-11-28. Therefore, we are unable to approve the refund at this time. \n\nPlease let us know if you need any further assistance.\n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "12": {
+    "case_id": 12,
+    "facts": {
+      "order_id": 12,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-27",
+      "tracking_number": null,
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "B",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Tracking number is missing.",
+    "draft": "Dear Customer,\n\nWe are writing regarding your dispute for order ID 12 placed on 2026-11-25 for the amount of 45.00. \n\nAs the tracking number is missing, we are unable to verify the delivery at this time. To help us resolve this for you by 2026-12-27, please provide additional proof regarding the item not received. \n\nThank you for your patience and cooperation.\n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "13": {
+    "case_id": 13,
+    "facts": {
+      "order_id": 13,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-25",
+      "tracking_number": null,
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Tracking number is missing.",
+    "draft": "{\n  \"reply\": \"Hello. Regarding order ID 13 placed on 2026-11-25 for the amount of 45.00, we are unable to process the dispute for the Backpack at this time. The tracking number is missing, so we still need valid tracking information or delivery proof to verify the delivery to the shipping address before the deadline of 2026-12-25. Thank you.\"\n}",
+    "warnings": []
+  },
+  "14": {
+    "case_id": 14,
+    "facts": {
+      "order_id": 14,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "40"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Dispute and order amounts conflict.",
+    "draft": "{\"dispute_reply\": \"Dear Customer, regarding order ID 14 for the Backpack placed on 2026-11-25 amounting to 45.00, we are currently reviewing the details. As the dispute amount and payment amount conflict (45.00 vs 40.00), additional proof is still needed to resolve this matter by 2026-12-30. Please provide the correct documentation.\"}",
+    "warnings": []
+  },
+  "15": {
+    "case_id": 15,
+    "facts": {
+      "order_id": 15,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2026-12-24",
+      "tracking_number": "T1",
+      "shipment_status": "lost",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": null,
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Deadline Policy",
+        "section": "Expired deadline",
+        "text": "A dispute whose response deadline has passed is accepted. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "The deadline has passed.",
+    "draft": "{\n  \"reply\": \"Dear Customer, regarding order ID 15 for the Backpack purchased on 2026-11-25 amounting to 45.00, we accept the dispute since the deadline has passed on 2026-12-24.\"\n}",
+    "warnings": []
+  },
+  "16": {
+    "case_id": 16,
+    "facts": {
+      "order_id": 16,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      }
+    ],
+    "recommendation": "FIGHT",
+    "reason": "This order has only one charge.",
+    "draft": "{\n  \"reply\": \"Dear Customer, regarding order ID 16 for the Backpack placed on 2026-11-25, our records show only a single payment of 45.00 associated with this order. As separate genuine orders can have equal amounts, we are contesting this dispute. If you believe there was a second charge, please provide additional payment records or bank statements showing the duplicate transaction.\"\n}",
+    "warnings": []
+  },
+  "17": {
+    "case_id": 17,
+    "facts": {
+      "order_id": 17,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45",
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "This order was charged more than once.",
+    "draft": "{\n  \"reply\": \"Hello, we are writing in regard to order ID 17 placed on 2026-11-25. After reviewing the payment records for the Backpack, we have verified that this order was charged more than once. As per our policy, we are accepting the dispute and will process a refund of 45.00 by 2026-12-30.\"\n}",
+    "warnings": []
+  },
+  "18": {
+    "case_id": 18,
+    "facts": {
+      "order_id": 18,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45",
+        "45",
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "This order was charged more than once.",
+    "draft": "Dear Customer,\n\nWe are writing regarding order ID 18 for the Backpack, placed on 2026-11-25. \n\nBased on our review, we have accepted your dispute because this order was charged more than once. A refund of 45.00 will be processed.\n\nPlease let us know if you have any further questions.\n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "19": {
+    "case_id": 19,
+    "facts": {
+      "order_id": 19,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": []
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Payment records are missing.",
+    "draft": "Dear Customer,\n\nWe are writing regarding order ID 19 placed on 2026-11-25 for the Backpack. \n\nRegarding your claim of being charged twice for the amount of 45.00, we currently need additional information. Payment records are missing, so please provide further proof of the duplicate charge so we can assist you further by 2026-12-30.\n\nThank you for your cooperation.",
+    "warnings": []
+  },
+  "20": {
+    "case_id": 20,
+    "facts": {
+      "order_id": 20,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45",
+        "10"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Payment amounts conflict.",
+    "draft": "{\n  \"reply\": \"Dear Customer, regarding order ID 20 placed on 2026-11-25 for the Backpack, we need more proof because payment amounts conflict. Please provide additional documentation regarding the payments of 45.00 and 10.00 by 2026-12-30.\"\n}",
+    "warnings": []
+  },
+  "21": {
+    "case_id": 21,
+    "facts": {
+      "order_id": 21,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-25",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      }
+    ],
+    "recommendation": "FIGHT",
+    "reason": "This order has only one charge.",
+    "draft": "Dear Customer,\n\nThank you for reaching out regarding order ID 21 for the Backpack, placed on 2026-11-25. \n\nWe have reviewed our payment records for this order, which show only one captured payment of 45.00 matching the order amount. Because our records indicate a single charge, we are unable to process a duplicate charge refund at this time. \n\nIf you believe there is a second charge, please provide the additional bank statement or transaction receipt showing the second charge of 45.00 so we can investigate further. \n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "22": {
+    "case_id": 22,
+    "facts": {
+      "order_id": 22,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-25",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45",
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "This order was charged more than once.",
+    "draft": "{\"recipient\": \"Customer\", \"message\": \"Dear Customer, regarding order ID 22 placed on 2026-11-25 for the amount of 45.00, we have reviewed your dispute for the Backpack. Since our records show multiple charges, we will accept the dispute and process a refund of 45.00 by 2026-12-25. Thank you.\"}",
+    "warnings": []
+  },
+  "23": {
+    "case_id": 23,
+    "facts": {
+      "order_id": 23,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-24",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      },
+      {
+        "document": "Deadline Policy",
+        "section": "Expired deadline",
+        "text": "A dispute whose response deadline has passed is accepted. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "The deadline has passed.",
+    "draft": "{\n  \"reply\": \"Dear Customer, we are responding to order ID 23 placed on 2026-11-25 for the Backpack. We accept the dispute regarding the duplicate charge as of 2026-12-24. No further proof is needed at this time.\"\n}",
+    "warnings": []
+  },
+  "24": {
+    "case_id": 24,
+    "facts": {
+      "order_id": 24,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-23",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "45",
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      },
+      {
+        "document": "Deadline Policy",
+        "section": "Expired deadline",
+        "text": "A dispute whose response deadline has passed is accepted. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "The deadline has passed.",
+    "draft": "{\"response\": \"Dear Customer, We have reviewed your dispute for order ID 24 regarding the Backpack purchased on 2026-11-25. As the response deadline of 2026-12-23 has passed, we have accepted your claim for the duplicate charge of 45.00.\"}",
+    "warnings": []
+  },
+  "25": {
+    "case_id": 25,
+    "facts": {
+      "order_id": 25,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "45",
+      "deadline": "2026-12-30",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "30"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Dispute and order amounts conflict.",
+    "draft": "```json\n{\n  \"reply\": \"Dear Customer, regarding order ID 25 placed on 2026-11-25 for the Backpack, we are unable to process your request for the amount of 45.00 at this time as payment records conflict with the dispute amount. Please provide additional proof of the duplicate charge by 2026-12-30 so we can review this further.\"\n}\n```",
+    "warnings": []
+  },
+  "26": {
+    "case_id": 26,
+    "facts": {
+      "order_id": 26,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "200",
+      "deadline": "2026-12-26",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "200"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      }
+    ],
+    "recommendation": "FIGHT",
+    "reason": "This order has only one charge.",
+    "draft": "{\n  \"reply\": \"Dear Customer,\\n\\nWe are writing regarding order ID 26 placed on 2026-11-25 for the Backpack. Our records show this order, delivered to address A on 2026-11-28 under tracking number T1, has only one captured payment of 200.00. As separate genuine orders can have equal amounts and there is only a single charge, we must dispute your claim. If you believe an error was made, please provide additional payment records or bank statements showing the duplicate transaction by 2026-12-26.\\n\\nSincerely,\\nCustomer Support\"\n}",
+    "warnings": []
+  },
+  "27": {
+    "case_id": 27,
+    "facts": {
+      "order_id": 27,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "12.50",
+      "deadline": "2026-12-27",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "12.50",
+        "12.50"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      }
+    ],
+    "recommendation": "ACCEPT",
+    "reason": "This order was charged more than once.",
+    "draft": "```json\n{\n  \"reply\": \"Dear Customer, regarding order ID 27 placed on 2026-11-25 for the Backpack, we have reviewed your dispute and accepted it because this order was charged more than once. We will process your refund of 12.50 shortly.\"\n}\n```",
+    "warnings": []
+  },
+  "28": {
+    "case_id": 28,
+    "facts": {
+      "order_id": 28,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "12.50",
+      "deadline": "2026-12-26",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": [
+        "12.50"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "FIGHT",
+    "reason": "Tracking shows delivery to the order address.",
+    "draft": "Dear Customer,\n\nWe are writing regarding your dispute for order ID 28 placed on 2026-11-25 for the amount of 12.50. \n\nPlease note that tracking number T1 shows the Backpack was delivered to your shipping address on 2026-11-28. \n\nIf you have any further questions or if additional assistance is needed, please let us know by 2026-12-26.\n\nSincerely,\nCustomer Support",
+    "warnings": []
+  },
+  "29": {
+    "case_id": 29,
+    "facts": {
+      "order_id": 29,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "item_not_received",
+      "amount": "45",
+      "deadline": "2027-01-01",
+      "tracking_number": "T1",
+      "shipment_status": "shipped",
+      "shipping_address": "A",
+      "delivery_address": "B",
+      "delivered_on": null,
+      "payment_amounts": [
+        "45"
+      ]
+    },
+    "policy": [
+      {
+        "document": "Item Not Received Policy",
+        "section": "Proof of delivery",
+        "text": "Fight only when tracking shows the parcel was delivered to the order's shipping address. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Missing or conflicting proof",
+        "text": "If the tracking number or delivery proof is missing, or the delivery address differs from the order, gather more proof. "
+      },
+      {
+        "document": "Item Not Received Policy",
+        "section": "Lost parcels",
+        "text": "If the carrier marks the parcel as lost, accept the dispute. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Proof of delivery is missing.",
+    "draft": "{\n  \"recommendation\": \"NEEDS_PROOF\",\n  \"reply\": \"Hello, regarding order ID 29 placed on 2026-11-25 for the Backpack (amount: 45.00), we are currently unable to confirm delivery. Proof of delivery is missing, as the delivery date is not recorded and the delivery address differs from the shipping address. Please provide the missing delivery confirmation showing that the parcel was delivered to the shipping address by 2027-01-01 so we can resolve this dispute.\"\n}",
+    "warnings": []
+  },
+  "30": {
+    "case_id": 30,
+    "facts": {
+      "order_id": 30,
+      "order_date": "2026-11-25",
+      "item": "Backpack",
+      "dispute_type": "charged_twice",
+      "amount": "99",
+      "deadline": "2026-12-28",
+      "tracking_number": "T1",
+      "shipment_status": "delivered",
+      "shipping_address": "A",
+      "delivery_address": "A",
+      "delivered_on": "2026-11-28",
+      "payment_amounts": []
+    },
+    "policy": [
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Repeated charge",
+        "text": "If one order has two or more captured payments of the same amount, accept the dispute. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Unclear payments",
+        "text": "If payment records are missing or amounts conflict, gather more proof. "
+      },
+      {
+        "document": "Duplicate Charge Policy",
+        "section": "Single charge",
+        "text": "If an order has one captured payment matching its amount, fight the dispute. Separate genuine orders can have equal amounts. "
+      }
+    ],
+    "recommendation": "NEEDS_PROOF",
+    "reason": "Payment records are missing.",
+    "draft": "{\n  \"reply\": \"Dear Customer, regarding order ID 30 for the Backpack placed on 2026-11-25, we have not yet been able to verify the duplicate charge of 99.00 because payment records are missing. Please provide additional payment proof by 2026-12-28 so we can review your dispute further.\"\n}",
+    "warnings": []
+  }
+}
