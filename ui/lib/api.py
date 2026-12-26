@@ -2,9 +2,9 @@ import requests
 import streamlit as st
 
 
-def api(method, path, **kwargs):
+def api(method, path, visitor=None, **kwargs):
     headers = {"x-api-key": st.secrets["API_KEY"],
-               "x-visitor-id": st.session_state.visitor}
+               "x-visitor-id": visitor or st.session_state.visitor}
     try:
         response = requests.request(method, st.secrets["API_URL"] + path,
                                     headers=headers, timeout=90, **kwargs)

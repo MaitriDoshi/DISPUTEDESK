@@ -22,7 +22,7 @@ page = st.navigation({
         st.Page("views/case.py", title="Case",
                 icon=":material/description:")],
     "Insights": [
-        st.Page("pages/1_Dashboard.py", title="Analytics",
+        st.Page("views/analytics.py", title="Analytics",
                 icon=":material/bar_chart:")]})
 
 with st.sidebar:
