@@ -5,7 +5,7 @@ ACCEPT or NEEDS_PROOF, AI drafts a reply, and a person approves it.
 
 **All data is made up. Nothing is sent to any payment company.**
 
-Live app: https://disputedesk-tndufsz8vmixxuknrwhqrf.streamlit.app/
+Live app: https://disputedesk-d6s6avnpywencmihsijxne.streamlit.app/
 (the first load can take about a minute)
 
 ## Architecture
